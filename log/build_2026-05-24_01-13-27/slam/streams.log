@@ -1,0 +1,19 @@
+[1.663s] Invoking command in '/home/orsted-793/Documents/AGV_V3/src/slam': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/slam build --build-base /home/orsted-793/Documents/AGV_V3/build/slam/build install --record /home/orsted-793/Documents/AGV_V3/build/slam/install.log --single-version-externally-managed install_data
+[2.180s] running egg_info
+[2.217s] writing ../../build/slam/slam.egg-info/PKG-INFO
+[2.217s] writing dependency_links to ../../build/slam/slam.egg-info/dependency_links.txt
+[2.218s] writing requirements to ../../build/slam/slam.egg-info/requires.txt
+[2.219s] writing top-level names to ../../build/slam/slam.egg-info/top_level.txt
+[2.294s] reading manifest file '../../build/slam/slam.egg-info/SOURCES.txt'
+[2.296s] writing manifest file '../../build/slam/slam.egg-info/SOURCES.txt'
+[2.296s] running build
+[2.297s] running build_py
+[2.299s] running install
+[2.310s] running install_lib
+[2.357s] running install_data
+[2.358s] running install_egg_info
+[2.394s] removing '/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages/slam-0.0.0-py3.12.egg-info' (and everything under it)
+[2.396s] Copying ../../build/slam/slam.egg-info to /home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages/slam-0.0.0-py3.12.egg-info
+[2.398s] running install_scripts
+[2.594s] writing list of installed files to '/home/orsted-793/Documents/AGV_V3/build/slam/install.log'
+[2.642s] Invoked command in '/home/orsted-793/Documents/AGV_V3/src/slam' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/slam build --build-base /home/orsted-793/Documents/AGV_V3/build/slam/build install --record /home/orsted-793/Documents/AGV_V3/build/slam/install.log --single-version-externally-managed install_data

@@ -1,0 +1,58 @@
+[1.140s] Invoking command in '/home/orsted-793/Documents/AGV_V3/src/sim': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim build --build-base /home/orsted-793/Documents/AGV_V3/build/sim/build install --record /home/orsted-793/Documents/AGV_V3/build/sim/install.log --single-version-externally-managed install_data
+[1.519s] running egg_info
+[1.520s] creating ../../build/sim/sim.egg-info
+[1.565s] writing ../../build/sim/sim.egg-info/PKG-INFO
+[1.565s] writing dependency_links to ../../build/sim/sim.egg-info/dependency_links.txt
+[1.566s] writing requirements to ../../build/sim/sim.egg-info/requires.txt
+[1.566s] writing top-level names to ../../build/sim/sim.egg-info/top_level.txt
+[1.566s] writing manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+[1.642s] reading manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+[1.643s] writing manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+[1.644s] running build
+[1.644s] running build_py
+[1.644s] creating /home/orsted-793/Documents/AGV_V3/build/sim/build
+[1.645s] creating /home/orsted-793/Documents/AGV_V3/build/sim/build/lib
+[1.645s] creating /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim
+[1.646s] copying sim/__init__.py -> /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim
+[1.646s] running install
+[1.653s] running install_lib
+[1.680s] creating /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim
+[1.680s] copying /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim/__init__.py -> /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim
+[1.681s] byte-compiling /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim/__init__.py to __init__.cpython-312.pyc
+[1.681s] running install_data
+[1.681s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share
+[1.681s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index
+[1.682s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index
+[1.682s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages
+[1.682s] copying resource/sim -> /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages
+[1.683s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim
+[1.683s] copying package.xml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim
+[1.683s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+[1.683s] copying launch/gazebo.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+[1.684s] copying launch/bringup.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+[1.684s] copying launch/display.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+[1.684s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+[1.685s] copying urdf/materials.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+[1.685s] copying urdf/agv.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+[1.686s] copying urdf/agv.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+[1.686s] copying urdf/sensors.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+[1.686s] copying urdf/agv.ros2control -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+[1.687s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.687s] copying meshes/l_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.687s] copying meshes/r_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.687s] copying meshes/base_link.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.687s] copying meshes/steering_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.687s] copying meshes/l_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.687s] copying meshes/r_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.689s] copying meshes/lidar_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+[1.689s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+[1.689s] copying config/ros_gz_bridge_gazebo.yaml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+[1.690s] copying config/gazebo.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+[1.690s] copying config/display.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+[1.690s] creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world
+[1.690s] copying world/maze_world.sdf -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world
+[1.690s] running install_egg_info
+[1.716s] Copying ../../build/sim/sim.egg-info to /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim-0.0.0-py3.12.egg-info
+[1.717s] running install_scripts
+[1.898s] writing list of installed files to '/home/orsted-793/Documents/AGV_V3/build/sim/install.log'
+[1.952s] Invoked command in '/home/orsted-793/Documents/AGV_V3/src/sim' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim build --build-base /home/orsted-793/Documents/AGV_V3/build/sim/build install --record /home/orsted-793/Documents/AGV_V3/build/sim/install.log --single-version-externally-managed install_data

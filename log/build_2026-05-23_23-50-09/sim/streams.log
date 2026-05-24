@@ -1,0 +1,20 @@
+[1.525s] Invoking command in '/home/orsted-793/Documents/AGV_V3/src/sim': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim build --build-base /home/orsted-793/Documents/AGV_V3/build/sim/build install --record /home/orsted-793/Documents/AGV_V3/build/sim/install.log --single-version-externally-managed install_data
+[1.926s] running egg_info
+[1.955s] writing ../../build/sim/sim.egg-info/PKG-INFO
+[1.955s] writing dependency_links to ../../build/sim/sim.egg-info/dependency_links.txt
+[1.956s] writing requirements to ../../build/sim/sim.egg-info/requires.txt
+[1.956s] writing top-level names to ../../build/sim/sim.egg-info/top_level.txt
+[2.011s] reading manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+[2.013s] writing manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+[2.014s] running build
+[2.014s] running build_py
+[2.014s] running install
+[2.024s] running install_lib
+[2.058s] running install_data
+[2.059s] copying package.xml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim
+[2.060s] running install_egg_info
+[2.093s] removing '/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim-0.0.0-py3.12.egg-info' (and everything under it)
+[2.097s] Copying ../../build/sim/sim.egg-info to /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim-0.0.0-py3.12.egg-info
+[2.099s] running install_scripts
+[2.294s] writing list of installed files to '/home/orsted-793/Documents/AGV_V3/build/sim/install.log'
+[2.364s] Invoked command in '/home/orsted-793/Documents/AGV_V3/src/sim' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim build --build-base /home/orsted-793/Documents/AGV_V3/build/sim/build install --record /home/orsted-793/Documents/AGV_V3/build/sim/install.log --single-version-externally-managed install_data

@@ -1,0 +1,56 @@
+running egg_info
+creating ../../build/sim/sim.egg-info
+writing ../../build/sim/sim.egg-info/PKG-INFO
+writing dependency_links to ../../build/sim/sim.egg-info/dependency_links.txt
+writing requirements to ../../build/sim/sim.egg-info/requires.txt
+writing top-level names to ../../build/sim/sim.egg-info/top_level.txt
+writing manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+reading manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+writing manifest file '../../build/sim/sim.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/orsted-793/Documents/AGV_V3/build/sim/build
+creating /home/orsted-793/Documents/AGV_V3/build/sim/build/lib
+creating /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim
+copying sim/__init__.py -> /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim
+running install
+running install_lib
+creating /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim
+copying /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim/__init__.py -> /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim
+byte-compiling /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages
+copying resource/sim -> /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim
+copying package.xml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+copying launch/gazebo.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+copying launch/bringup.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+copying launch/display.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+copying urdf/materials.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+copying urdf/agv.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+copying urdf/agv.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+copying urdf/sensors.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+copying urdf/agv.ros2control -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+copying meshes/l_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+copying meshes/r_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+copying meshes/base_link.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+copying meshes/steering_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+copying meshes/l_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+copying meshes/r_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+copying meshes/lidar_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+copying config/ros_gz_bridge_gazebo.yaml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+copying config/gazebo.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+copying config/display.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world
+copying world/maze_world.sdf -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world
+running install_egg_info
+Copying ../../build/sim/sim.egg-info to /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/orsted-793/Documents/AGV_V3/build/sim/install.log'
