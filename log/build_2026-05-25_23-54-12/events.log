@@ -1,0 +1,840 @@
+[0.000000] (-) TimerEvent: {}
+[0.000792] (agv) JobQueued: {'identifier': 'agv', 'dependencies': OrderedDict()}
+[0.000894] (sim) JobQueued: {'identifier': 'sim', 'dependencies': OrderedDict()}
+[0.001590] (slam) JobQueued: {'identifier': 'slam', 'dependencies': OrderedDict()}
+[0.001658] (turtlebot3_gazebo) JobQueued: {'identifier': 'turtlebot3_gazebo', 'dependencies': OrderedDict()}
+[0.001704] (agv) JobStarted: {'identifier': 'agv'}
+[0.012657] (sim) JobStarted: {'identifier': 'sim'}
+[0.099561] (-) TimerEvent: {}
+[0.199936] (-) TimerEvent: {}
+[0.300241] (-) TimerEvent: {}
+[0.400655] (-) TimerEvent: {}
+[0.501020] (-) TimerEvent: {}
+[0.603554] (-) TimerEvent: {}
+[0.703781] (-) TimerEvent: {}
+[0.804034] (-) TimerEvent: {}
+[0.905583] (-) TimerEvent: {}
+[1.008473] (-) TimerEvent: {}
+[1.108740] (-) TimerEvent: {}
+[1.209004] (-) TimerEvent: {}
+[1.309274] (-) TimerEvent: {}
+[1.409558] (-) TimerEvent: {}
+[1.476458] (sim) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/sim', 'build', '--build-base', '/home/orsted-793/Documents/AGV_V3/build/sim/build', 'install', '--record', '/home/orsted-793/Documents/AGV_V3/build/sim/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/orsted-793/Documents/AGV_V3/src/sim', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'orsted-793', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/orsted-793', 'OLDPWD': '/home/orsted-793/Documents', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2417', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'orsted-793', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'orsted-793', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/orsted-793-Aspire-A314-22:@/tmp/.ICE-unix/2170,unix/orsted-793-Aspire-A314-22:/tmp/.ICE-unix/2170', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/994a312a_189a_422e_bcdf_d1c4e3b3105d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VZ4YP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/orsted-793/Documents/AGV_V3/build/sim', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/orsted-793/Documents/AGV_V3/build/sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.494252] (agv) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/agv', 'build', '--build-base', '/home/orsted-793/Documents/AGV_V3/build/agv/build', 'install', '--record', '/home/orsted-793/Documents/AGV_V3/build/agv/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/orsted-793/Documents/AGV_V3/src/agv', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'orsted-793', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/orsted-793', 'OLDPWD': '/home/orsted-793/Documents', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2417', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'orsted-793', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'orsted-793', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/orsted-793-Aspire-A314-22:@/tmp/.ICE-unix/2170,unix/orsted-793-Aspire-A314-22:/tmp/.ICE-unix/2170', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/994a312a_189a_422e_bcdf_d1c4e3b3105d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VZ4YP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/orsted-793/Documents/AGV_V3/build/agv', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/orsted-793/Documents/AGV_V3/build/agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.510345] (-) TimerEvent: {}
+[1.610616] (-) TimerEvent: {}
+[1.710884] (-) TimerEvent: {}
+[1.813520] (-) TimerEvent: {}
+[1.880187] (sim) StdoutLine: {'line': b'running egg_info\n'}
+[1.880671] (sim) StdoutLine: {'line': b'creating ../../build/sim/sim.egg-info\n'}
+[1.886188] (agv) StdoutLine: {'line': b'running egg_info\n'}
+[1.886957] (agv) StdoutLine: {'line': b'creating ../../build/agv/agv.egg-info\n'}
+[1.909624] (sim) StdoutLine: {'line': b'writing ../../build/sim/sim.egg-info/PKG-INFO\n'}
+[1.910201] (sim) StdoutLine: {'line': b'writing dependency_links to ../../build/sim/sim.egg-info/dependency_links.txt\n'}
+[1.910771] (sim) StdoutLine: {'line': b'writing requirements to ../../build/sim/sim.egg-info/requires.txt\n'}
+[1.910913] (sim) StdoutLine: {'line': b'writing top-level names to ../../build/sim/sim.egg-info/top_level.txt\n'}
+[1.912418] (sim) StdoutLine: {'line': b"writing manifest file '../../build/sim/sim.egg-info/SOURCES.txt'\n"}
+[1.913590] (-) TimerEvent: {}
+[1.917609] (agv) StdoutLine: {'line': b'writing ../../build/agv/agv.egg-info/PKG-INFO\n'}
+[1.918461] (agv) StdoutLine: {'line': b'writing dependency_links to ../../build/agv/agv.egg-info/dependency_links.txt\n'}
+[1.918994] (agv) StdoutLine: {'line': b'writing requirements to ../../build/agv/agv.egg-info/requires.txt\n'}
+[1.922113] (agv) StdoutLine: {'line': b'writing top-level names to ../../build/agv/agv.egg-info/top_level.txt\n'}
+[1.922319] (agv) StdoutLine: {'line': b"writing manifest file '../../build/agv/agv.egg-info/SOURCES.txt'\n"}
+[1.975637] (sim) StdoutLine: {'line': b"reading manifest file '../../build/sim/sim.egg-info/SOURCES.txt'\n"}
+[1.976608] (sim) StdoutLine: {'line': b"writing manifest file '../../build/sim/sim.egg-info/SOURCES.txt'\n"}
+[1.976918] (sim) StdoutLine: {'line': b'running build\n'}
+[1.977056] (sim) StdoutLine: {'line': b'running build_py\n'}
+[1.977232] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/sim/build\n'}
+[1.977412] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/sim/build/lib\n'}
+[1.977616] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim\n'}
+[1.977740] (sim) StdoutLine: {'line': b'copying sim/__init__.py -> /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim\n'}
+[1.977896] (sim) StdoutLine: {'line': b'running install\n'}
+[1.983482] (agv) StdoutLine: {'line': b"reading manifest file '../../build/agv/agv.egg-info/SOURCES.txt'\n"}
+[1.984585] (agv) StdoutLine: {'line': b"writing manifest file '../../build/agv/agv.egg-info/SOURCES.txt'\n"}
+[1.984980] (agv) StdoutLine: {'line': b'running build\n'}
+[1.985219] (agv) StdoutLine: {'line': b'running build_py\n'}
+[1.985602] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/agv/build\n'}
+[1.985882] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/agv/build/lib\n'}
+[1.986245] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/agv/build/lib/agv\n'}
+[1.986722] (agv) StdoutLine: {'line': b'copying agv/__init__.py -> /home/orsted-793/Documents/AGV_V3/build/agv/build/lib/agv\n'}
+[1.986848] (sim) StdoutLine: {'line': b'running install_lib\n'}
+[1.986996] (agv) StdoutLine: {'line': b'running install\n'}
+[1.995766] (agv) StdoutLine: {'line': b'running install_lib\n'}
+[2.014339] (-) TimerEvent: {}
+[2.014892] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim\n'}
+[2.016580] (sim) StdoutLine: {'line': b'copying /home/orsted-793/Documents/AGV_V3/build/sim/build/lib/sim/__init__.py -> /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim\n'}
+[2.018571] (sim) StdoutLine: {'line': b'byte-compiling /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim/__init__.py to __init__.cpython-312.pyc\n'}
+[2.019392] (sim) StdoutLine: {'line': b'running install_data\n'}
+[2.019569] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index\n'}
+[2.019665] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index\n'}
+[2.020456] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages\n'}
+[2.020552] (sim) StdoutLine: {'line': b'copying resource/sim -> /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages\n'}
+[2.020647] (sim) StdoutLine: {'line': b'copying package.xml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim\n'}
+[2.020735] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch\n'}
+[2.020828] (sim) StdoutLine: {'line': b'copying launch/gazebo.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch\n'}
+[2.021978] (sim) StdoutLine: {'line': b'copying launch/bringup.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch\n'}
+[2.022159] (sim) StdoutLine: {'line': b'copying launch/display.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch\n'}
+[2.024357] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf\n'}
+[2.024518] (sim) StdoutLine: {'line': b'copying urdf/materials.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf\n'}
+[2.024615] (sim) StdoutLine: {'line': b'copying urdf/agv.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf\n'}
+[2.024706] (sim) StdoutLine: {'line': b'copying urdf/agv.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf\n'}
+[2.024793] (sim) StdoutLine: {'line': b'copying urdf/sensors.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf\n'}
+[2.024967] (sim) StdoutLine: {'line': b'copying urdf/agv.ros2control -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf\n'}
+[2.025070] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.025232] (sim) StdoutLine: {'line': b'copying meshes/l_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.025497] (sim) StdoutLine: {'line': b'copying meshes/r_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.025604] (sim) StdoutLine: {'line': b'copying meshes/base_link.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.025701] (sim) StdoutLine: {'line': b'copying meshes/steering_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.025803] (sim) StdoutLine: {'line': b'copying meshes/l_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.025907] (sim) StdoutLine: {'line': b'copying meshes/r_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.025995] (sim) StdoutLine: {'line': b'copying meshes/lidar_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes\n'}
+[2.026139] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config\n'}
+[2.026232] (sim) StdoutLine: {'line': b'copying config/ros_gz_bridge_gazebo.yaml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config\n'}
+[2.026332] (sim) StdoutLine: {'line': b'copying config/gazebo.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config\n'}
+[2.026423] (sim) StdoutLine: {'line': b'copying config/display.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config\n'}
+[2.026508] (sim) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world\n'}
+[2.026592] (sim) StdoutLine: {'line': b'copying world/maze_world.sdf -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world\n'}
+[2.026675] (sim) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.032356] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages/agv\n'}
+[2.033483] (agv) StdoutLine: {'line': b'copying /home/orsted-793/Documents/AGV_V3/build/agv/build/lib/agv/__init__.py -> /home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages/agv\n'}
+[2.033686] (agv) StdoutLine: {'line': b'byte-compiling /home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages/agv/__init__.py to __init__.cpython-312.pyc\n'}
+[2.034174] (agv) StdoutLine: {'line': b'running install_data\n'}
+[2.034505] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/agv/share/ament_index\n'}
+[2.034777] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/agv/share/ament_index/resource_index\n'}
+[2.035022] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/agv/share/ament_index/resource_index/packages\n'}
+[2.035489] (agv) StdoutLine: {'line': b'copying resource/agv -> /home/orsted-793/Documents/AGV_V3/install/agv/share/ament_index/resource_index/packages\n'}
+[2.035821] (agv) StdoutLine: {'line': b'copying package.xml -> /home/orsted-793/Documents/AGV_V3/install/agv/share/agv\n'}
+[2.035983] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/launch\n'}
+[2.036247] (agv) StdoutLine: {'line': b'copying launch/gazebo.launch.py -> /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/launch\n'}
+[2.036583] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/meshes\n'}
+[2.036860] (agv) StdoutLine: {'line': b'copying meshes/steering.stl -> /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/meshes\n'}
+[2.037304] (agv) StdoutLine: {'line': b'copying meshes/base.stl -> /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/meshes\n'}
+[2.042053] (agv) StdoutLine: {'line': b'copying meshes/front_wheel.stl -> /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/meshes\n'}
+[2.042503] (agv) StdoutLine: {'line': b'copying meshes/back_wheel.stl -> /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/meshes\n'}
+[2.042860] (agv) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/urdf\n'}
+[2.043144] (agv) StdoutLine: {'line': b'copying urdf/agv.urdf -> /home/orsted-793/Documents/AGV_V3/install/agv/share/agv/urdf\n'}
+[2.044321] (agv) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.057854] (sim) StdoutLine: {'line': b'Copying ../../build/sim/sim.egg-info to /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim-0.0.0-py3.12.egg-info\n'}
+[2.058941] (sim) StdoutLine: {'line': b'running install_scripts\n'}
+[2.079420] (agv) StdoutLine: {'line': b'Copying ../../build/agv/agv.egg-info to /home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages/agv-0.0.0-py3.12.egg-info\n'}
+[2.079659] (agv) StdoutLine: {'line': b'running install_scripts\n'}
+[2.114439] (-) TimerEvent: {}
+[2.215577] (-) TimerEvent: {}
+[2.250644] (sim) StdoutLine: {'line': b"writing list of installed files to '/home/orsted-793/Documents/AGV_V3/build/sim/install.log'\n"}
+[2.281407] (agv) StdoutLine: {'line': b"writing list of installed files to '/home/orsted-793/Documents/AGV_V3/build/agv/install.log'\n"}
+[2.306532] (sim) CommandEnded: {'returncode': 0}
+[2.316518] (-) TimerEvent: {}
+[2.322124] (sim) JobEnded: {'identifier': 'sim', 'rc': 0}
+[2.323960] (slam) JobStarted: {'identifier': 'slam'}
+[2.416653] (-) TimerEvent: {}
+[2.517036] (-) TimerEvent: {}
+[2.617450] (-) TimerEvent: {}
+[2.628601] (agv) CommandEnded: {'returncode': 0}
+[2.634855] (agv) JobEnded: {'identifier': 'agv', 'rc': 0}
+[2.635589] (turtlebot3_gazebo) JobStarted: {'identifier': 'turtlebot3_gazebo'}
+[2.646850] (turtlebot3_gazebo) JobProgress: {'identifier': 'turtlebot3_gazebo', 'progress': 'cmake'}
+[2.647544] (turtlebot3_gazebo) Command: {'cmd': ['/usr/bin/cmake', '/home/orsted-793/Documents/AGV_V3/src/turtlebot3_gazebo', '-DCMAKE_INSTALL_PREFIX=/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo'], 'cwd': '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'orsted-793', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/orsted-793', 'OLDPWD': '/home/orsted-793/Documents', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2417', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'orsted-793', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'orsted-793', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/orsted-793-Aspire-A314-22:@/tmp/.ICE-unix/2170,unix/orsted-793-Aspire-A314-22:/tmp/.ICE-unix/2170', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/994a312a_189a_422e_bcdf_d1c4e3b3105d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VZ4YP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy'}), 'shell': False}
+[2.718183] (-) TimerEvent: {}
+[2.791276] (turtlebot3_gazebo) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[2.818320] (-) TimerEvent: {}
+[2.919442] (-) TimerEvent: {}
+[2.930681] (turtlebot3_gazebo) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[2.954713] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.019701] (-) TimerEvent: {}
+[3.078864] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.094649] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.095571] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.097542] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.109071] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.119791] (-) TimerEvent: {}
+[3.220041] (-) TimerEvent: {}
+[3.244974] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.261036] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.261692] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.262537] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.270383] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.320136] (-) TimerEvent: {}
+[3.421382] (-) TimerEvent: {}
+[3.490131] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[3.493042] (slam) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/slam', 'build', '--build-base', '/home/orsted-793/Documents/AGV_V3/build/slam/build', 'install', '--record', '/home/orsted-793/Documents/AGV_V3/build/slam/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/orsted-793/Documents/AGV_V3/src/slam', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'orsted-793', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/orsted-793', 'OLDPWD': '/home/orsted-793/Documents', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2417', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'orsted-793', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'orsted-793', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/orsted-793-Aspire-A314-22:@/tmp/.ICE-unix/2170,unix/orsted-793-Aspire-A314-22:/tmp/.ICE-unix/2170', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/994a312a_189a_422e_bcdf_d1c4e3b3105d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VZ4YP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/orsted-793/Documents/AGV_V3/build/slam', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/orsted-793/Documents/AGV_V3/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[3.522352] (-) TimerEvent: {}
+[3.623027] (-) TimerEvent: {}
+[3.662053] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found ros_gz_sim: 1.0.22 (/opt/ros/jazzy/share/ros_gz_sim/cmake)\n'}
+[3.723134] (-) TimerEvent: {}
+[3.748014] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[3.774563] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[3.802553] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.823229] (-) TimerEvent: {}
+[3.837393] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.894268] (slam) StdoutLine: {'line': b'running egg_info\n'}
+[3.894671] (slam) StdoutLine: {'line': b'creating ../../build/slam/slam.egg-info\n'}
+[3.924642] (-) TimerEvent: {}
+[3.925670] (slam) StdoutLine: {'line': b'writing ../../build/slam/slam.egg-info/PKG-INFO\n'}
+[3.925881] (slam) StdoutLine: {'line': b'writing dependency_links to ../../build/slam/slam.egg-info/dependency_links.txt\n'}
+[3.925984] (slam) StdoutLine: {'line': b'writing requirements to ../../build/slam/slam.egg-info/requires.txt\n'}
+[3.926117] (slam) StdoutLine: {'line': b'writing top-level names to ../../build/slam/slam.egg-info/top_level.txt\n'}
+[3.926211] (slam) StdoutLine: {'line': b"writing manifest file '../../build/slam/slam.egg-info/SOURCES.txt'\n"}
+[3.977376] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[3.981701] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.987523] (slam) StdoutLine: {'line': b"reading manifest file '../../build/slam/slam.egg-info/SOURCES.txt'\n"}
+[3.988285] (slam) StdoutLine: {'line': b"writing manifest file '../../build/slam/slam.egg-info/SOURCES.txt'\n"}
+[3.989030] (slam) StdoutLine: {'line': b'running build\n'}
+[3.989189] (slam) StdoutLine: {'line': b'running build_py\n'}
+[3.989376] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/slam/build\n'}
+[3.989671] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/slam/build/lib\n'}
+[3.989781] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/build/slam/build/lib/slam\n'}
+[3.989872] (slam) StdoutLine: {'line': b'copying slam/__init__.py -> /home/orsted-793/Documents/AGV_V3/build/slam/build/lib/slam\n'}
+[3.990348] (slam) StdoutLine: {'line': b'running install\n'}
+[3.998448] (slam) StdoutLine: {'line': b'running install_lib\n'}
+[4.025341] (-) TimerEvent: {}
+[4.028739] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages/slam\n'}
+[4.028930] (slam) StdoutLine: {'line': b'copying /home/orsted-793/Documents/AGV_V3/build/slam/build/lib/slam/__init__.py -> /home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages/slam\n'}
+[4.029469] (slam) StdoutLine: {'line': b'byte-compiling /home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages/slam/__init__.py to __init__.cpython-312.pyc\n'}
+[4.029989] (slam) StdoutLine: {'line': b'running install_data\n'}
+[4.030167] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index\n'}
+[4.030448] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index/resource_index\n'}
+[4.030837] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index/resource_index/packages\n'}
+[4.030965] (slam) StdoutLine: {'line': b'copying resource/slam -> /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index/resource_index/packages\n'}
+[4.031284] (slam) StdoutLine: {'line': b'copying package.xml -> /home/orsted-793/Documents/AGV_V3/install/slam/share/slam\n'}
+[4.032434] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/launch\n'}
+[4.032523] (slam) StdoutLine: {'line': b'copying launch/slam.launch.py -> /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/launch\n'}
+[4.032606] (slam) StdoutLine: {'line': b'creating /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/config\n'}
+[4.032688] (slam) StdoutLine: {'line': b'copying config/slam_params.yaml -> /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/config\n'}
+[4.032769] (slam) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.064079] (slam) StdoutLine: {'line': b'Copying ../../build/slam/slam.egg-info to /home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages/slam-0.0.0-py3.12.egg-info\n'}
+[4.065456] (slam) StdoutLine: {'line': b'running install_scripts\n'}
+[4.109510] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[4.126340] (-) TimerEvent: {}
+[4.141203] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[4.173371] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.226435] (-) TimerEvent: {}
+[4.264879] (slam) StdoutLine: {'line': b"writing list of installed files to '/home/orsted-793/Documents/AGV_V3/build/slam/install.log'\n"}
+[4.316530] (slam) CommandEnded: {'returncode': 0}
+[4.321815] (slam) JobEnded: {'identifier': 'slam', 'rc': 0}
+[4.327337] (-) TimerEvent: {}
+[4.427633] (-) TimerEvent: {}
+[4.528021] (-) TimerEvent: {}
+[4.576613] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[4.616815] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[4.628151] (-) TimerEvent: {}
+[4.653623] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found gz_math_vendor: 0.0.8 (/opt/ros/jazzy/share/gz_math_vendor/cmake)\n'}
+[4.665609] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[4.674270] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-math7\n'}
+[4.676945] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.677323] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-utils2\n'}
+[4.682456] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found gz_sim_vendor: 0.0.10 (/opt/ros/jazzy/share/gz_sim_vendor/cmake)\n'}
+[4.728275] (-) TimerEvent: {}
+[4.762584] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sim8 -- found version 8.11.0\n'}
+[4.762871] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sim8\n'}
+[4.765123] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for sdformat14 -- found version 14.9.0\n'}
+[4.765305] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of sdformat14\n'}
+[4.773217] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[4.792347] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found tinyxml2, version 10.0.0\n'}
+[4.828378] (-) TimerEvent: {}
+[4.829016] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[4.829288] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.832181] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-utils2\n'}
+[4.832359] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-utils2> component [cli]\n'}
+[4.832973] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2-cli -- found version 2.2.1\n'}
+[4.833199] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-utils2-cli\n'}
+[4.837160] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[4.837396] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2\n'}
+[4.837904] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.838550] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-plugin2> component [loader]\n'}
+[4.841420] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2-loader -- found version 2.0.4\n'}
+[4.841837] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2-loader\n'}
+[4.842249] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-plugin2> component [register]\n'}
+[4.844989] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2-register -- found version 2.0.4\n'}
+[4.845344] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2-register\n'}
+[4.848245] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-transport13 -- found version 13.5.0\n'}
+[4.848610] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-transport13\n'}
+[4.928492] (-) TimerEvent: {}
+[5.010513] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.21.12") \n'}
+[5.027065] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[5.028576] (-) TimerEvent: {}
+[5.034301] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[5.056904] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libzmq, version 4.3.5\n'}
+[5.105402] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[5.115245] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[5.128684] (-) TimerEvent: {}
+[5.140684] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found uuid, version 2.39.3\n'}
+[5.178405] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[5.178642] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[5.181288] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-msgs10 -- found version 10.3.2\n'}
+[5.181641] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-msgs10\n'}
+[5.210715] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[5.211288] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[5.220092] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-transport13> component [log]\n'}
+[5.223203] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-transport13-log -- found version 13.5.0\n'}
+[5.223435] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-transport13-log\n'}
+[5.224030] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-transport13> component [parameters]\n'}
+[5.226562] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-transport13-parameters -- found version 13.5.0\n'}
+[5.226812] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-transport13-parameters\n'}
+[5.228145] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-msgs10 -- found version 10.3.2\n'}
+[5.228765] (-) TimerEvent: {}
+[5.231711] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[5.232092] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5\n'}
+[5.233646] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[5.233889] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[5.235631] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[5.237569] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[5.246881] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [av]\n'}
+[5.250155] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5-av -- found version 5.8.0\n'}
+[5.250540] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-av\n'}
+[5.259333] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libswscale'\n"}
+[5.279907] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libswscale, version 7.5.100\n'}
+[5.317915] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found SWSCALE: TRUE  \n'}
+[5.325460] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavdevice >= 56.4.100'\n"}
+[5.328862] (-) TimerEvent: {}
+[5.348333] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libavdevice, version 60.3.100\n'}
+[5.404317] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found AVDEVICE: TRUE (Required is at least version "56.4.100") \n'}
+[5.413086] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavformat'\n"}
+[5.428975] (-) TimerEvent: {}
+[5.441408] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libavformat, version 60.16.100\n'}
+[5.483376] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found AVFORMAT: TRUE  \n'}
+[5.491413] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavcodec'\n"}
+[5.510746] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libavcodec, version 60.31.102\n'}
+[5.529079] (-) TimerEvent: {}
+[5.553778] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found AVCODEC: TRUE  \n'}
+[5.563964] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libavutil'\n"}
+[5.595136] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libavutil, version 58.29.100\n'}
+[5.629394] (-) TimerEvent: {}
+[5.666138] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found AVUTIL: TRUE  \n'}
+[5.666982] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [events]\n'}
+[5.670207] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5-events -- found version 5.8.0\n'}
+[5.670537] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-events\n'}
+[5.671056] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[5.671825] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [graphics]\n'}
+[5.675614] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5-graphics -- found version 5.8.0\n'}
+[5.676016] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-graphics\n'}
+[5.676402] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[5.683769] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found GzAssimp: TRUE (found version "5.3.0") \n'}
+[5.685317] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [io]\n'}
+[5.687872] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5-io -- found version 5.8.0\n'}
+[5.688127] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-io\n'}
+[5.688849] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [profiler]\n'}
+[5.692592] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5-profiler -- found version 5.8.0\n'}
+[5.692954] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-profiler\n'}
+[5.696878] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-fuel_tools9 -- found version 9.1.1\n'}
+[5.697252] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-fuel_tools9\n'}
+[5.729492] (-) TimerEvent: {}
+[5.806219] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "8.5.0")  \n'}
+[5.821456] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[5.830365] (-) TimerEvent: {}
+[5.845628] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[5.882409] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[5.905227] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'yaml-0.1'\n"}
+[5.926224] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found yaml-0.1, version 0.2.5\n'}
+[5.930471] (-) TimerEvent: {}
+[5.966446] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found YAML: TRUE  \n'}
+[5.975116] (turtlebot3_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[5.994247] (turtlebot3_gazebo) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[6.030584] (-) TimerEvent: {}
+[6.033995] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[6.034231] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.034475] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.034567] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5\n'}
+[6.034654] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.034739] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[6.034824] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[6.043616] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [testing]\n'}
+[6.046826] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5-testing -- found version 5.8.0\n'}
+[6.047179] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-testing\n'}
+[6.048431] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.048964] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-msgs10 -- found version 10.3.2\n'}
+[6.052744] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-gui8 -- found version 8.4.0\n'}
+[6.053085] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-gui8\n'}
+[6.089631] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.090709] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.091314] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.091905] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[6.092480] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-transport13 -- found version 13.5.0\n'}
+[6.095433] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-rendering8 -- found version 8.2.3\n'}
+[6.095765] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-rendering8\n'}
+[6.096205] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.096525] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-math7\n'}
+[6.096960] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.097240] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-math7> component [eigen3]\n'}
+[6.100789] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7-eigen3 -- found version 7.5.2\n'}
+[6.101122] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-math7-eigen3\n'}
+[6.112927] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.113343] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5\n'}
+[6.113681] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.113969] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[6.114188] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[6.126400] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [graphics]\n'}
+[6.126618] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [events]\n'}
+[6.126723] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-common5> component [geospatial]\n'}
+[6.128749] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5-geospatial -- found version 5.8.0\n'}
+[6.129055] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-geospatial\n'}
+[6.129567] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.130141] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.130662] (-) TimerEvent: {}
+[6.132677] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[6.133025] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2\n'}
+[6.133238] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.133482] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-plugin2> component [all]\n'}
+[6.138330] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for all libraries of gz-plugin2 -- found version 2.0.4\n'}
+[6.138598] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[6.140201] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.160397] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL \n'}
+[6.162004] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-msgs10 -- found version 10.3.2\n'}
+[6.198153] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-physics7 -- found version 7.6.0\n'}
+[6.198610] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics7\n'}
+[6.198955] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.199266] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.199770] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[6.200240] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.201749] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-physics7> component [heightmap]\n'}
+[6.204040] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-physics7-heightmap -- found version 7.6.0\n'}
+[6.204398] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics7-heightmap\n'}
+[6.204718] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.205358] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-physics7> component [mesh]\n'}
+[6.207858] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-physics7-mesh -- found version 7.6.0\n'}
+[6.208282] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics7-mesh\n'}
+[6.208607] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.209136] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-physics7> component [sdf]\n'}
+[6.211456] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-physics7-sdf -- found version 7.6.0\n'}
+[6.211799] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics7-sdf\n'}
+[6.212127] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for sdformat14 -- found version 14.9.0\n'}
+[6.216115] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.216511] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8\n'}
+[6.230807] (-) TimerEvent: {}
+[6.242688] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.243224] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.243646] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-transport13 -- found version 13.5.0\n'}
+[6.244146] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-rendering8 -- found version 8.2.3\n'}
+[6.244677] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-msgs10 -- found version 10.3.2\n'}
+[6.245164] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for sdformat14 -- found version 14.9.0\n'}
+[6.245909] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [air_pressure]\n'}
+[6.248077] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-air_pressure -- found version 8.2.2\n'}
+[6.248460] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-air_pressure\n'}
+[6.248945] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [air_speed]\n'}
+[6.251058] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-air_speed -- found version 8.2.2\n'}
+[6.251441] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-air_speed\n'}
+[6.251920] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [altimeter]\n'}
+[6.254163] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-altimeter -- found version 8.2.2\n'}
+[6.254573] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-altimeter\n'}
+[6.254999] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [imu]\n'}
+[6.257805] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-imu -- found version 8.2.2\n'}
+[6.258259] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-imu\n'}
+[6.258781] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [force_torque]\n'}
+[6.260247] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-force_torque -- found version 8.2.2\n'}
+[6.260609] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-force_torque\n'}
+[6.261137] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [logical_camera]\n'}
+[6.263254] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-logical_camera -- found version 8.2.2\n'}
+[6.263607] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-logical_camera\n'}
+[6.264094] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [magnetometer]\n'}
+[6.266182] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-magnetometer -- found version 8.2.2\n'}
+[6.266537] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-magnetometer\n'}
+[6.267013] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [navsat]\n'}
+[6.269097] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-navsat -- found version 8.2.2\n'}
+[6.269449] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-navsat\n'}
+[6.269943] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [dvl]\n'}
+[6.272045] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-dvl -- found version 8.2.2\n'}
+[6.272403] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-dvl\n'}
+[6.274353] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.274622] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8\n'}
+[6.299754] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.300191] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.8.0\n'}
+[6.300723] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-transport13 -- found version 13.5.0\n'}
+[6.301216] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-rendering8 -- found version 8.2.3\n'}
+[6.301742] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-msgs10 -- found version 10.3.2\n'}
+[6.302404] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for sdformat14 -- found version 14.9.0\n'}
+[6.302762] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [rendering]\n'}
+[6.304837] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-rendering -- found version 8.2.2\n'}
+[6.305180] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-rendering\n'}
+[6.307398] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [rendering]\n'}
+[6.307739] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [lidar]\n'}
+[6.308999] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-lidar -- found version 8.2.2\n'}
+[6.309424] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-lidar\n'}
+[6.309756] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.310482] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [gpu_lidar]\n'}
+[6.312633] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-gpu_lidar -- found version 8.2.2\n'}
+[6.312993] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-gpu_lidar\n'}
+[6.313374] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.314066] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [camera]\n'}
+[6.316200] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-camera -- found version 8.2.2\n'}
+[6.316560] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-camera\n'}
+[6.316879] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.317629] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [boundingbox_camera]\n'}
+[6.319759] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-boundingbox_camera -- found version 8.2.2\n'}
+[6.320106] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-boundingbox_camera\n'}
+[6.320626] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [segmentation_camera]\n'}
+[6.324366] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-segmentation_camera -- found version 8.2.2\n'}
+[6.324703] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-segmentation_camera\n'}
+[6.324911] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [depth_camera]\n'}
+[6.326313] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-depth_camera -- found version 8.2.2\n'}
+[6.326706] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-depth_camera\n'}
+[6.327019] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.327743] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [rgbd_camera]\n'}
+[6.329861] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-rgbd_camera -- found version 8.2.2\n'}
+[6.330197] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-rgbd_camera\n'}
+[6.330536] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.330883] (-) TimerEvent: {}
+[6.333451] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [thermal_camera]\n'}
+[6.333984] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-thermal_camera -- found version 8.2.2\n'}
+[6.334279] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-thermal_camera\n'}
+[6.334531] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8 -- found version 8.2.2\n'}
+[6.337253] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for <gz-sensors8> component [wide_angle_camera]\n'}
+[6.337808] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-sensors8-wide_angle_camera -- found version 8.2.2\n'}
+[6.337940] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors8-wide_angle_camera\n'}
+[6.339102] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-rendering8 -- found version 8.2.3\n'}
+[6.340241] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.2\n'}
+[6.340453] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[6.368620] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[6.431346] (-) TimerEvent: {}
+[6.497786] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Configuring done (3.8s)\n'}
+[6.531477] (-) TimerEvent: {}
+[6.541403] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[6.551428] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Build files have been written to: /home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo\n'}
+[6.571594] (turtlebot3_gazebo) CommandEnded: {'returncode': 0}
+[6.572373] (turtlebot3_gazebo) JobProgress: {'identifier': 'turtlebot3_gazebo', 'progress': 'build'}
+[6.573522] (turtlebot3_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo', '--', '-j2', '-l2'], 'cwd': '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'orsted-793', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/orsted-793', 'OLDPWD': '/home/orsted-793/Documents', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2417', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'orsted-793', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'orsted-793', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/orsted-793-Aspire-A314-22:@/tmp/.ICE-unix/2170,unix/orsted-793-Aspire-A314-22:/tmp/.ICE-unix/2170', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/994a312a_189a_422e_bcdf_d1c4e3b3105d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VZ4YP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy'}), 'shell': False}
+[6.631726] (-) TimerEvent: {}
+[6.642344] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/turtlebot3_drive.dir/src/turtlebot3_drive.cpp.o\x1b[0m\n'}
+[6.645346] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/obstacles.dir/src/obstacles.cpp.o\x1b[0m\n'}
+[6.731831] (-) TimerEvent: {}
+[6.832127] (-) TimerEvent: {}
+[6.933713] (-) TimerEvent: {}
+[7.034007] (-) TimerEvent: {}
+[7.134338] (-) TimerEvent: {}
+[7.236538] (-) TimerEvent: {}
+[7.336918] (-) TimerEvent: {}
+[7.437751] (-) TimerEvent: {}
+[7.538069] (-) TimerEvent: {}
+[7.638374] (-) TimerEvent: {}
+[7.738686] (-) TimerEvent: {}
+[7.839004] (-) TimerEvent: {}
+[7.939327] (-) TimerEvent: {}
+[8.040831] (-) TimerEvent: {}
+[8.142366] (-) TimerEvent: {}
+[8.242656] (-) TimerEvent: {}
+[8.342946] (-) TimerEvent: {}
+[8.443248] (-) TimerEvent: {}
+[8.543545] (-) TimerEvent: {}
+[8.643842] (-) TimerEvent: {}
+[8.746737] (-) TimerEvent: {}
+[8.847046] (-) TimerEvent: {}
+[8.947367] (-) TimerEvent: {}
+[9.047683] (-) TimerEvent: {}
+[9.147995] (-) TimerEvent: {}
+[9.248325] (-) TimerEvent: {}
+[9.351330] (-) TimerEvent: {}
+[9.451639] (-) TimerEvent: {}
+[9.551943] (-) TimerEvent: {}
+[9.652252] (-) TimerEvent: {}
+[9.754607] (-) TimerEvent: {}
+[9.854903] (-) TimerEvent: {}
+[9.958847] (-) TimerEvent: {}
+[10.059147] (-) TimerEvent: {}
+[10.159457] (-) TimerEvent: {}
+[10.175903] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 37%] \x1b[32m\x1b[1mLinking CXX shared library libobstacles.so\x1b[0m\n'}
+[10.259568] (-) TimerEvent: {}
+[10.359889] (-) TimerEvent: {}
+[10.460365] (-) TimerEvent: {}
+[10.476475] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 37%] Built target obstacles\n'}
+[10.502423] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/obstacle1.dir/src/obstacle1.cpp.o\x1b[0m\n'}
+[10.560476] (-) TimerEvent: {}
+[10.660780] (-) TimerEvent: {}
+[10.763826] (-) TimerEvent: {}
+[10.864131] (-) TimerEvent: {}
+[10.967375] (-) TimerEvent: {}
+[11.069524] (-) TimerEvent: {}
+[11.169830] (-) TimerEvent: {}
+[11.273257] (-) TimerEvent: {}
+[11.376838] (-) TimerEvent: {}
+[11.480048] (-) TimerEvent: {}
+[11.581519] (-) TimerEvent: {}
+[11.681832] (-) TimerEvent: {}
+[11.785542] (-) TimerEvent: {}
+[11.888819] (-) TimerEvent: {}
+[11.992848] (-) TimerEvent: {}
+[12.093157] (-) TimerEvent: {}
+[12.196375] (-) TimerEvent: {}
+[12.299980] (-) TimerEvent: {}
+[12.403621] (-) TimerEvent: {}
+[12.503931] (-) TimerEvent: {}
+[12.604509] (-) TimerEvent: {}
+[12.708368] (-) TimerEvent: {}
+[12.812028] (-) TimerEvent: {}
+[12.912327] (-) TimerEvent: {}
+[13.015633] (-) TimerEvent: {}
+[13.119423] (-) TimerEvent: {}
+[13.219801] (-) TimerEvent: {}
+[13.320492] (-) TimerEvent: {}
+[13.335396] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libobstacle1.so\x1b[0m\n'}
+[13.420613] (-) TimerEvent: {}
+[13.520967] (-) TimerEvent: {}
+[13.590961] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 62%] Built target obstacle1\n'}
+[13.615348] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/obstacle2.dir/src/obstacle2.cpp.o\x1b[0m\n'}
+[13.621065] (-) TimerEvent: {}
+[13.722485] (-) TimerEvent: {}
+[13.822801] (-) TimerEvent: {}
+[13.926393] (-) TimerEvent: {}
+[14.030037] (-) TimerEvent: {}
+[14.133319] (-) TimerEvent: {}
+[14.236459] (-) TimerEvent: {}
+[14.340060] (-) TimerEvent: {}
+[14.444109] (-) TimerEvent: {}
+[14.544426] (-) TimerEvent: {}
+[14.646531] (-) TimerEvent: {}
+[14.746840] (-) TimerEvent: {}
+[14.847152] (-) TimerEvent: {}
+[14.947467] (-) TimerEvent: {}
+[15.047775] (-) TimerEvent: {}
+[15.151366] (-) TimerEvent: {}
+[15.255013] (-) TimerEvent: {}
+[15.358287] (-) TimerEvent: {}
+[15.458606] (-) TimerEvent: {}
+[15.564661] (-) TimerEvent: {}
+[15.664974] (-) TimerEvent: {}
+[15.765303] (-) TimerEvent: {}
+[15.868666] (-) TimerEvent: {}
+[15.968972] (-) TimerEvent: {}
+[16.072271] (-) TimerEvent: {}
+[16.173221] (-) TimerEvent: {}
+[16.273506] (-) TimerEvent: {}
+[16.374363] (-) TimerEvent: {}
+[16.435884] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX shared library libobstacle2.so\x1b[0m\n'}
+[16.474477] (-) TimerEvent: {}
+[16.575537] (-) TimerEvent: {}
+[16.680883] (-) TimerEvent: {}
+[16.706413] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 87%] Built target obstacle2\n'}
+[16.781017] (-) TimerEvent: {}
+[16.881415] (-) TimerEvent: {}
+[16.981802] (-) TimerEvent: {}
+[17.082188] (-) TimerEvent: {}
+[17.184542] (-) TimerEvent: {}
+[17.284929] (-) TimerEvent: {}
+[17.385330] (-) TimerEvent: {}
+[17.485723] (-) TimerEvent: {}
+[17.586104] (-) TimerEvent: {}
+[17.686511] (-) TimerEvent: {}
+[17.786899] (-) TimerEvent: {}
+[17.887287] (-) TimerEvent: {}
+[17.987684] (-) TimerEvent: {}
+[18.088066] (-) TimerEvent: {}
+[18.188460] (-) TimerEvent: {}
+[18.288840] (-) TimerEvent: {}
+[18.389235] (-) TimerEvent: {}
+[18.489635] (-) TimerEvent: {}
+[18.590023] (-) TimerEvent: {}
+[18.690413] (-) TimerEvent: {}
+[18.790817] (-) TimerEvent: {}
+[18.891199] (-) TimerEvent: {}
+[18.991601] (-) TimerEvent: {}
+[19.091980] (-) TimerEvent: {}
+[19.192365] (-) TimerEvent: {}
+[19.292753] (-) TimerEvent: {}
+[19.393133] (-) TimerEvent: {}
+[19.493599] (-) TimerEvent: {}
+[19.593991] (-) TimerEvent: {}
+[19.698197] (-) TimerEvent: {}
+[19.799357] (-) TimerEvent: {}
+[19.899656] (-) TimerEvent: {}
+[20.000052] (-) TimerEvent: {}
+[20.100462] (-) TimerEvent: {}
+[20.200861] (-) TimerEvent: {}
+[20.301259] (-) TimerEvent: {}
+[20.401669] (-) TimerEvent: {}
+[20.502082] (-) TimerEvent: {}
+[20.602487] (-) TimerEvent: {}
+[20.659386] (turtlebot3_gazebo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable turtlebot3_drive\x1b[0m\n'}
+[20.702600] (-) TimerEvent: {}
+[20.802949] (-) TimerEvent: {}
+[20.903423] (-) TimerEvent: {}
+[21.003864] (-) TimerEvent: {}
+[21.104268] (-) TimerEvent: {}
+[21.204667] (-) TimerEvent: {}
+[21.252612] (turtlebot3_gazebo) StdoutLine: {'line': b'[100%] Built target turtlebot3_drive\n'}
+[21.265772] (turtlebot3_gazebo) CommandEnded: {'returncode': 0}
+[21.266475] (turtlebot3_gazebo) JobProgress: {'identifier': 'turtlebot3_gazebo', 'progress': 'install'}
+[21.279099] (turtlebot3_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo'], 'cwd': '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'orsted-793', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/orsted-793', 'OLDPWD': '/home/orsted-793/Documents', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2417', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'orsted-793', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'orsted-793', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/orsted-793-Aspire-A314-22:@/tmp/.ICE-unix/2170,unix/orsted-793-Aspire-A314-22:/tmp/.ICE-unix/2170', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/994a312a_189a_422e_bcdf_d1c4e3b3105d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VZ4YP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/orsted-793/Documents/AGV_V3/install/slam:/home/orsted-793/Documents/AGV_V3/install/sim:/home/orsted-793/Documents/AGV_V3/install/agv:/opt/ros/jazzy'}), 'shell': False}
+[21.288881] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[21.289179] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/turtlebot3_drive\n'}
+[21.294961] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/turtlebot3_drive" to ""\n'}
+[21.295526] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacles.so\n'}
+[21.296835] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacles.so" to ""\n'}
+[21.297256] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle1.so\n'}
+[21.297618] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle1.so" to ""\n'}
+[21.297963] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle2.so\n'}
+[21.298410] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle2.so" to ""\n'}
+[21.298824] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch\n'}
+[21.299124] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/empty_world.launch.py\n'}
+[21.299779] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage4.launch.py\n'}
+[21.300716] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage1.launch.py\n'}
+[21.301656] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/bringup.launch.py\n'}
+[21.302325] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_world.launch.py\n'}
+[21.303234] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/robot_state_publisher.launch.py\n'}
+[21.303484] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/spawn_turtlebot3.launch.py\n'}
+[21.303691] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage2.launch.py\n'}
+[21.303954] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_house.launch.py\n'}
+[21.304236] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage3.launch.py\n'}
+[21.304668] (-) TimerEvent: {}
+[21.306261] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models\n'}
+[21.306619] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world\n'}
+[21.306863] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles\n'}
+[21.309744] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.config\n'}
+[21.309905] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.sdf\n'}
+[21.309999] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1\n'}
+[21.310088] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.config\n'}
+[21.312081] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.sdf\n'}
+[21.312192] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2\n'}
+[21.312787] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.config\n'}
+[21.312900] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.sdf\n'}
+[21.312986] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls\n'}
+[21.313070] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.config\n'}
+[21.313153] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/textures\n'}
+[21.313244] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/textures/wood.png\n'}
+[21.313344] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.sdf\n'}
+[21.313429] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.config\n'}
+[21.313512] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box\n'}
+[21.313597] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.config\n'}
+[21.313679] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.sdf\n'}
+[21.313763] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/textures\n'}
+[21.313846] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/textures/wood.png\n'}
+[21.313947] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.sdf\n'}
+[21.314031] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle\n'}
+[21.314114] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.config\n'}
+[21.314197] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.sdf\n'}
+[21.314279] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model-1_4.sdf\n'}
+[21.315190] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam\n'}
+[21.315622] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.config\n'}
+[21.315933] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.sdf\n'}
+[21.316547] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model-1_4.sdf\n'}
+[21.316891] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger\n'}
+[21.316985] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.config\n'}
+[21.317069] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.sdf\n'}
+[21.317152] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model-1_4.sdf\n'}
+[21.317233] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house\n'}
+[21.317802] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table\n'}
+[21.318139] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/meshes\n'}
+[21.318234] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/meshes/cafe_table.dae\n'}
+[21.318332] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/model.config\n'}
+[21.318420] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials\n'}
+[21.318593] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials/textures\n'}
+[21.318696] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials/textures/Maple.jpg\n'}
+[21.318791] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/materials/textures/Wood_Floor_Dark.jpg\n'}
+[21.318875] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/model.sdf\n'}
+[21.318958] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/cafe_table/model-1_4.sdf\n'}
+[21.319040] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox\n'}
+[21.319123] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/meshes\n'}
+[21.319206] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/meshes/mailbox.dae\n'}
+[21.319288] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model.config\n'}
+[21.319396] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials\n'}
+[21.319491] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/scripts\n'}
+[21.319585] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/scripts/mailbox.material\n'}
+[21.319683] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures\n'}
+[21.319772] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures/Mailbox_Spec.png\n'}
+[21.319904] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures/Mailbox_Diffuse.png\n'}
+[21.320784] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/materials/textures/Mailbox_Diffuse.tga.orig\n'}
+[21.323331] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model.sdf\n'}
+[21.324239] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model-1_4.sdf\n'}
+[21.324447] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/mailbox/model-1_3.sdf\n'}
+[21.324814] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.config\n'}
+[21.324932] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/textures\n'}
+[21.325113] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/textures/wood.png\n'}
+[21.325555] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/textures/bricks.png\n'}
+[21.331028] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.sdf\n'}
+[21.331877] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can\n'}
+[21.332079] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/meshes\n'}
+[21.332340] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/meshes/trash_can.dae\n'}
+[21.333792] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/model.config\n'}
+[21.334106] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/first_2015_trash_can/model.sdf\n'}
+[21.334449] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble\n'}
+[21.334560] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/meshes\n'}
+[21.334828] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/meshes/table_lightmap.dae\n'}
+[21.335687] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/model.config\n'}
+[21.335908] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials\n'}
+[21.336151] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/scripts\n'}
+[21.336274] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/scripts/table_lightmap.material\n'}
+[21.336512] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/textures\n'}
+[21.336708] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/textures/marble.png\n'}
+[21.337471] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/materials/textures/table_lightmap.png\n'}
+[21.338202] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/model.sdf\n'}
+[21.338464] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/table_marble/model-1_4.sdf\n'}
+[21.338711] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world\n'}
+[21.338981] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes\n'}
+[21.339203] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/hexagon.dae\n'}
+[21.339350] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/wall.dae\n'}
+[21.339558] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.config\n'}
+[21.339783] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.sdf\n'}
+[21.340007] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model-1_4.sdf\n'}
+[21.340223] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common\n'}
+[21.340539] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes\n'}
+[21.340671] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels\n'}
+[21.340841] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/right_tire.stl\n'}
+[21.342191] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/left_tire.stl\n'}
+[21.343956] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_pi_base.dae\n'}
+[21.344446] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/burger_base.dae\n'}
+[21.345442] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/lds.dae\n'}
+[21.345865] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors\n'}
+[21.345964] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/lds.stl\n'}
+[21.347073] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.jpg\n'}
+[21.347499] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.jpg\n'}
+[21.347759] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.dae\n'}
+[21.358789] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.dae\n'}
+[21.359564] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_base.dae\n'}
+[21.359924] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases\n'}
+[21.360148] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/burger_base.stl\n'}
+[21.366926] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_base.stl\n'}
+[21.385538] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_pi_base.stl\n'}
+[21.394579] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/tire.dae\n'}
+[21.395938] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/r200.dae\n'}
+[21.396876] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/model.config\n'}
+[21.397328] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi\n'}
+[21.397432] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model-1_4_.sdf\n'}
+[21.397627] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.config\n'}
+[21.397802] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.sdf\n'}
+[21.398026] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params\n'}
+[21.398170] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_burger_bridge.yaml\n'}
+[21.398369] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_waffle_pi_bridge.yaml\n'}
+[21.398634] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_burger_cam_bridge.yaml\n'}
+[21.398836] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_waffle_bridge.yaml\n'}
+[21.399129] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//rviz\n'}
+[21.399318] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//rviz/tb3_gazebo.rviz\n'}
+[21.399713] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf\n'}
+[21.399924] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger_cam.urdf\n'}
+[21.400216] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle.urdf\n'}
+[21.400475] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle_pi.urdf\n'}
+[21.400838] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/common_properties.urdf\n'}
+[21.401039] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger.urdf\n'}
+[21.401213] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds\n'}
+[21.401504] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage2.world\n'}
+[21.401724] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_house.world\n'}
+[21.402009] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_world.world\n'}
+[21.402103] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_autorace_2020.world\n'}
+[21.402194] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/empty_world.world\n'}
+[21.402753] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage4.world\n'}
+[21.403096] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage3.world\n'}
+[21.403348] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage1.world\n'}
+[21.403539] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include/\n'}
+[21.403667] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo\n'}
+[21.403760] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_light_plugin.hpp\n'}
+[21.404063] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle2.hpp\n'}
+[21.404710] (-) TimerEvent: {}
+[21.405209] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_bar_plugin.hpp\n'}
+[21.405352] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/turtlebot3_drive.hpp\n'}
+[21.406016] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle1.hpp\n'}
+[21.406120] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacles.hpp\n'}
+[21.406214] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/ament_index/resource_index/package_run_dependencies/turtlebot3_gazebo\n'}
+[21.406314] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/ament_index/resource_index/parent_prefix_path/turtlebot3_gazebo\n'}
+[21.406400] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.sh\n'}
+[21.406484] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.dsv\n'}
+[21.406567] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.sh\n'}
+[21.406657] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.dsv\n'}
+[21.406740] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.bash\n'}
+[21.406822] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.sh\n'}
+[21.406904] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.zsh\n'}
+[21.406986] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.dsv\n'}
+[21.407068] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.dsv\n'}
+[21.407152] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/ament_index/resource_index/packages/turtlebot3_gazebo\n'}
+[21.407234] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[21.408715] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[21.408860] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig.cmake\n'}
+[21.408950] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig-version.cmake\n'}
+[21.409035] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Installing: /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.xml\n'}
+[21.409658] (turtlebot3_gazebo) CommandEnded: {'returncode': 0}
+[21.425746] (turtlebot3_gazebo) JobEnded: {'identifier': 'turtlebot3_gazebo', 'rc': 0}
+[21.426664] (-) EventReactorShutdown: {}

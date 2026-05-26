@@ -10,8 +10,8 @@
 <link name="base_link">
   <inertial>
     <origin xyz="-7.468460785912896e-15 0.32254679480617127 0.5264232706138166" rpy="0 0 0"/>
-    <mass value="3798.135089782217"/>
-    <inertia ixx="809.599032" iyy="693.831911" izz="483.833348" ixy="0.0" iyz="-155.416232" ixz="0.0"/>
+    <mass value="100.00"/>
+    <inertia ixx="80.599032" iyy="69.831911" izz="48.833348" ixy="0.0" iyz="-15.416232" ixz="0.0"/>
   </inertial>
   <visual>
     <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -171,14 +171,14 @@
   <origin xyz="-0.175 0.0 -0.06" rpy="0 0 0"/>
   <parent link="steering_1"/>
   <child link="r_wheel_1"/>
-  <axis xyz="-1.0 0.0 0.0"/>
+  <axis xyz="1.0 0.0 0.0"/>
 </joint>
 
 <joint name="steer_joint" type="revolute">
   <origin xyz="0.0 0.4 -0.01" rpy="0 0 0"/>
   <parent link="base_link"/>
   <child link="steering_1"/>
-  <axis xyz="0.0 0.0 -1.0"/>
+  <axis xyz="0.0 0.0 1.0"/>
   <limit upper="0.349066" lower="-0.349066" effort="100" velocity="100"/>
 </joint>
 

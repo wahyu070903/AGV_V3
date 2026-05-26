@@ -2,12 +2,17 @@
 <robot name="agv" xmlns:xacro="http://www.ros.org/wiki/xacro" >
     <gazebo>
         <plugin
-            filename="gz-sim-diff-drive-system"
-            name="gz::sim::systems::DiffDrive">
+            filename="gz-sim-ackermann-steering-system"
+            name="gz::sim::systems::AckermannSteering">
             <left_joint>l_wheel_joint</left_joint>
             <right_joint>r_wheel_joint</right_joint>
-            <wheel_separation>1.2</wheel_separation>
-            <wheel_radius>0.4</wheel_radius>
+            <left_steering_joint>steer_joint</left_steering_joint>
+            <right_steering_joint>steer_joint</right_steering_joint>
+            <kingpin_width>0.35</kingpin_width>
+            <steering_limit>0.349066</steering_limit>
+            <wheel_base>0.99</wheel_base>
+            <wheel_separation>0.35</wheel_separation>
+            <wheel_radius>0.138</wheel_radius>
             <odom_publish_frequency>10</odom_publish_frequency>
             <topic>cmd_vel</topic>
             <odom_topic>odom</odom_topic>

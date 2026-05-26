@@ -33,7 +33,7 @@
     <!-- FIX 3: Added <intensity> — directional lights in GZ Harmonic require it;
          without it the scene can appear completely dark or incorrectly lit -->
     <light type="directional" name="sun">
-      <cast_shadows>true</cast_shadows>
+      <cast_shadows>false</cast_shadows>
       <pose>0 0 10 0 0 0</pose>
       <diffuse>1.0 1.0 1.0 1</diffuse>
       <specular>0.2 0.2 0.2 1</specular>
