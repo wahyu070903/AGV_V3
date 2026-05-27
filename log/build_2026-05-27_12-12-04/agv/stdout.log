@@ -1,0 +1,13 @@
+running develop
+running egg_info
+writing agv.egg-info/PKG-INFO
+writing dependency_links to agv.egg-info/dependency_links.txt
+writing requirements to agv.egg-info/requires.txt
+writing top-level names to agv.egg-info/top_level.txt
+reading manifest file 'agv.egg-info/SOURCES.txt'
+writing manifest file 'agv.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages/agv.egg-link (link to .)
+
+Installed /home/orsted-793/Documents/AGV_V3/build/agv
+running symlink_data

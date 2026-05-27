@@ -1,0 +1,44 @@
+running develop
+running egg_info
+creating sim.egg-info
+writing sim.egg-info/PKG-INFO
+writing dependency_links to sim.egg-info/dependency_links.txt
+writing requirements to sim.egg-info/requires.txt
+writing top-level names to sim.egg-info/top_level.txt
+writing manifest file 'sim.egg-info/SOURCES.txt'
+reading manifest file 'sim.egg-info/SOURCES.txt'
+writing manifest file 'sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/orsted-793/Documents/AGV_V3/install/sim/lib/python3.12/site-packages/sim.egg-link (link to .)
+
+Installed /home/orsted-793/Documents/AGV_V3/build/sim
+running symlink_data
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/resource/sim -> /home/orsted-793/Documents/AGV_V3/install/sim/share/ament_index/resource_index/packages
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/package.xml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/launch/gazebo.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/launch/bringup.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/launch/display.launch.py -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/launch
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/urdf/materials.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/urdf/agv.xacro -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/urdf/agv.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/urdf/sensors.gazebo -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/urdf/agv.ros2control -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/urdf
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/meshes/l_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/meshes/r_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/meshes/base_link.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/meshes/steering_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/meshes/l_caster_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/meshes/r_wheel_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/meshes/lidar_1.stl -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/meshes
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/config/ros_gz_bridge_gazebo.yaml -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/config/gazebo.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/config/display.rviz -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/config
+creating /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world
+symbolically linking /home/orsted-793/Documents/AGV_V3/build/sim/world/maze_world.sdf -> /home/orsted-793/Documents/AGV_V3/install/sim/share/sim/world

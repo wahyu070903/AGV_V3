@@ -1,7 +1,10 @@
 <?xml version="1.0" ?>
 <robot name="agv">
-    <material name="brown">
-        <color rgba="0.8706 0.8118 0.7647 1.0"/>
+    <material name="red">
+        <color rgba="1.0 0.0 0.0 1.0"/>
+    </material>
+    <material name="yellow">
+        <color rgba="1.0 1.0 0.0 1.0"/>
     </material>
 
     <link name="base_footprint"/>
@@ -9,23 +12,23 @@
     <joint name="base_joint" type="fixed">
         <parent link="base_footprint"/>
         <child link="base_link"/>
-        <origin xyz="0.0 0.0 0.010" rpy="0 0 0"/>
+        <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
     </joint>
 
 
     <link name="base_link">
         <visual>
-        <origin xyz="-0.032 0 0.0" rpy="0 0 0"/>
+        <origin xyz="0 0 0.0" rpy="3.14 -1.57 1.57"/>
         <geometry>
             <mesh filename="package://agv/meshes/base.stl" scale="0.001 0.001 0.001"/>
         </geometry>
-        <material name="light_black"/>
+        <material name="red"/>
         </visual>
 
         <collision>
-        <origin xyz="-0.032 0 0.070" rpy="0 0 0"/>
+        <origin xyz="0 0 0.950" rpy="0 0 0"/>
         <geometry>
-            <box size="0.140 0.140 0.143"/>
+            <box size="1.120 0.980 1.700"/>
         </geometry>
         </collision>
 
@@ -39,23 +42,23 @@
     <joint name="right_front_wheel_joint" type="continuous">
         <parent link="base_link"/>
         <child link="right_front_wheel_link"/>
-        <origin xyz="0.0 -0.08 0.023" rpy="-1.57 0 0"/>
-        <axis xyz="0 0 1"/>
+        <origin xyz="0.775 -0.164 -0.0225" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
     </joint>
 
     <link name="right_front_wheel_link">
         <visual>
-        <origin xyz="0 0 0" rpy="1.57 0 0"/>
+        <origin xyz="-0.775 0.164 0.0225" rpy="3.14 -1.57 1.57"/>
         <geometry>
             <mesh filename="package://agv/meshes/front_wheel.stl" scale="0.001 0.001 0.001"/>
         </geometry>
-        <material name="dark"/>
+        <material name="red"/>
         </visual>
 
         <collision>
-        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <origin xyz="0.0 -0.04 0.0" rpy="3.14 -1.57 1.57"/>
         <geometry>
-            <cylinder length="0.018" radius="0.033"/>
+            <cylinder length="0.080" radius="0.035"/>
         </geometry>
         </collision>
 
@@ -69,17 +72,47 @@
     <joint name="left_front_wheel_joint" type="continuous">
         <parent link="base_link"/>
         <child link="left_front_wheel_link"/>
-        <origin xyz="0.0 0.08 0.023" rpy="-1.57 0 0"/>
-        <axis xyz="0 0 1"/>
+        <origin xyz="0.775 0.164 -0.0225" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
     </joint>
 
     <link name="left_front_wheel_link">
         <visual>
-        <origin xyz="0 0 0" rpy="1.57 0 0"/>
+        <origin xyz="-0.775 0.244 0.0225" rpy="3.14 -1.57 1.57"/>
         <geometry>
             <mesh filename="package://agv/meshes/front_wheel.stl" scale="0.001 0.001 0.001"/>
         </geometry>
-        <material name="dark"/>
+        <material name="red"/>
+        </visual>
+
+        <collision>
+        <origin xyz="0.0 0.04 0.0" rpy="3.14 -1.57 1.57"/>
+        <geometry>
+            <cylinder length="0.080" radius="0.035"/>
+        </geometry>
+        </collision>
+
+        <inertial>
+        <origin xyz="0 0 0" />
+        <mass value="2.8498940e-02" />
+        <inertia ixx="1.1175580e-05" ixy="-4.2369783e-11" ixz="-5.9381719e-09" iyy="1.1192413e-05" iyz="-1.4400107e-11" izz="2.0712558e-05" />
+        </inertial>
+    </link>
+
+    <joint name="left_steer" type="continuous">
+        <parent link="base_link"/>
+        <child link="left_steer_link"/>
+        <origin xyz="-0.205 0.27197 0.0415" rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+
+    <link name="left_steer_link">
+        <visual>
+        <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 3.14"/>
+        <geometry>
+            <mesh filename="package://agv/meshes/steering.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="red"/>
         </visual>
 
         <collision>
@@ -99,47 +132,17 @@
     <joint name="right_steer" type="continuous">
         <parent link="base_link"/>
         <child link="right_steer_link"/>
-        <origin xyz="0.0 0.08 0.023" rpy="-1.57 0 0"/>
+        <origin xyz="-0.205 -0.27197 0.0415" rpy="0 0 0"/>
         <axis xyz="0 0 1"/>
     </joint>
 
     <link name="right_steer_link">
         <visual>
-        <origin xyz="0 0 0" rpy="1.57 0 0"/>
+        <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 3.14"/>
         <geometry>
             <mesh filename="package://agv/meshes/steering.stl" scale="0.001 0.001 0.001"/>
         </geometry>
-        <material name="dark"/>
-        </visual>
-
-        <collision>
-        <origin xyz="0 0 0" rpy="0 0 0"/>
-        <geometry>
-            <cylinder length="0.018" radius="0.033"/>
-        </geometry>
-        </collision>
-
-        <inertial>
-        <origin xyz="0 0 0" />
-        <mass value="2.8498940e-02" />
-        <inertia ixx="1.1175580e-05" ixy="-4.2369783e-11" ixz="-5.9381719e-09" iyy="1.1192413e-05" iyz="-1.4400107e-11" izz="2.0712558e-05" />
-        </inertial>
-    </link>
-
-    <joint name="left_steer" type="continuous">
-        <parent link="base_link"/>
-        <child link="left_steer_link"/>
-        <origin xyz="0.0 -0.08 0.023" rpy="-1.57 0 0"/>
-        <axis xyz="0 0 1"/>
-    </joint>
-
-    <link name="left_steer_link">
-        <visual>
-        <origin xyz="0 0 0" rpy="1.57 0 0"/>
-        <geometry>
-            <mesh filename="package://agv/meshes/steering.stl" scale="0.001 0.001 0.001"/>
-        </geometry>
-        <material name="dark"/>
+        <material name="red"/>
         </visual>
 
         <collision>
@@ -159,8 +162,8 @@
     <joint name="right_back_wheel_joint" type="continuous">
         <parent link="right_steer_link"/>
         <child link="right_back_wheel_link"/>
-        <origin xyz="0.0 0.08 0.023" rpy="-1.57 0 0"/>
-        <axis xyz="0 0 1"/>
+        <origin xyz="-0.037568 0.0 -0.066 " rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
     </joint>
 
     <link name="right_back_wheel_link">
@@ -169,13 +172,13 @@
         <geometry>
             <mesh filename="package://agv/meshes/back_wheel.stl" scale="0.001 0.001 0.001"/>
         </geometry>
-        <material name="dark"/>
+        <material name="red"/>
         </visual>
 
         <collision>
-        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <origin xyz="0 0 0" rpy="1.57 0 0"/>
         <geometry>
-            <cylinder length="0.018" radius="0.033"/>
+            <cylinder length="0.028" radius="0.043"/>
         </geometry>
         </collision>
 
@@ -189,8 +192,8 @@
     <joint name="left_back_wheel_joint" type="continuous">
         <parent link="left_steer_link"/>
         <child link="left_back_wheel_link"/>
-        <origin xyz="0.0 -0.08 0.023" rpy="-1.57 0 0"/>
-        <axis xyz="0 0 1"/>
+        <origin xyz="-0.037568 0.0 -0.066 " rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
     </joint>
 
     <link name="left_back_wheel_link">
@@ -199,20 +202,50 @@
         <geometry>
             <mesh filename="package://agv/meshes/back_wheel.stl" scale="0.001 0.001 0.001"/>
         </geometry>
-        <material name="dark"/>
+        <material name="red"/>
         </visual>
 
         <collision>
-        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <origin xyz="0 0 0" rpy="1.57 0 0"/>
         <geometry>
-            <cylinder length="0.018" radius="0.033"/>
+            <cylinder length="0.028" radius="0.043"/>
         </geometry>
         </collision>
 
         <inertial>
-        <origin xyz="0 0 0" />
+        <origin xyz="0 0 0"/>
         <mass value="2.8498940e-02" />
         <inertia ixx="1.1175580e-05" ixy="-4.2369783e-11" ixz="-5.9381719e-09" iyy="1.1192413e-05" iyz="-1.4400107e-11" izz="2.0712558e-05" />
         </inertial>
+    </link>
+
+    <plugin
+      filename="gz-sim-sensors-system"
+      name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <joint name="lidar_joint" type="fixed">
+        <parent link="base_link"/>
+        <child link="lidar_link"/>
+        <origin xyz="-0.060 0.0 0.68250 " rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+
+    <link name="lidar_link">
+        <visual>
+        <origin xyz="0 0 0.026" rpy="0 0 0"/>
+        <geometry>
+            <cylinder length="0.052" radius="0.032"/>
+        </geometry>
+        <material name="yellow"/>
+        </visual>
+
+        <collision>
+        <origin xyz="0 0 0.26" rpy="0 0 0"/>
+        <geometry>
+            <cylinder length="0.052" radius="0.032"/>
+        </geometry>
+        </collision>
     </link>
 </robot>

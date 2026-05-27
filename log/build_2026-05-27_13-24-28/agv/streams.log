@@ -1,0 +1,15 @@
+[1.622s] Invoking command in '/home/orsted-793/Documents/AGV_V3/build/agv': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orsted-793/Documents/AGV_V3/build/agv/build --no-deps symlink_data
+[2.081s] running develop
+[2.372s] running egg_info
+[2.400s] writing agv.egg-info/PKG-INFO
+[2.401s] writing dependency_links to agv.egg-info/dependency_links.txt
+[2.401s] writing requirements to agv.egg-info/requires.txt
+[2.402s] writing top-level names to agv.egg-info/top_level.txt
+[2.460s] reading manifest file 'agv.egg-info/SOURCES.txt'
+[2.461s] writing manifest file 'agv.egg-info/SOURCES.txt'
+[2.493s] running build_ext
+[2.494s] Creating /home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages/agv.egg-link (link to .)
+[2.495s] 
+[2.495s] Installed /home/orsted-793/Documents/AGV_V3/build/agv
+[2.495s] running symlink_data
+[2.583s] Invoked command in '/home/orsted-793/Documents/AGV_V3/build/agv' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/agv/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orsted-793/Documents/AGV_V3/build/agv/build --no-deps symlink_data

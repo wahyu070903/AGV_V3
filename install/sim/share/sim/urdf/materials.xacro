@@ -1,8 +1,1 @@
-<?xml version="1.0" ?>
-<robot name="agv" xmlns:xacro="http://www.ros.org/wiki/xacro" >
-
-<material name="silver">
-  <color rgba="0.700 0.700 0.700 1.000"/>
-</material>
-
-</robot>
+/home/orsted-793/Documents/AGV_V3/build/sim/urdf/materials.xacro
