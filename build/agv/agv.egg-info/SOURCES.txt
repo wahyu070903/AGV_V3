@@ -9,6 +9,7 @@ agv.egg-info/requires.txt
 agv.egg-info/top_level.txt
 agv.egg-info/zip-safe
 config/display.rviz
+config/ros_gz_bridge_gazebo.yaml
 launch/gazebo.launch.py
 meshes/back_wheel.stl
 meshes/base.stl

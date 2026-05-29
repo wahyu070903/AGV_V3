@@ -27,6 +27,7 @@ def generate_launch_description():
     world_file = os.path.join(pkg_agv, 'world', 'myworld.world')
 
     rviz_config_file = os.path.join(pkg_agv, 'config', 'display.rviz')
+    ros_gz_bridge_config = os.path.join(pkg_agv, 'config', 'ros_gz_bridge_gazebo.yaml')
 
     robot_state_publisher = Node(
         package='robot_state_publisher',
@@ -79,7 +80,13 @@ def generate_launch_description():
         executable='joint_state_publisher_gui',
         name='joint_state_publisher_gui'
     )
-
+    
+    ros_gz_bridge = Node(
+        package='ros_gz_bridge',
+        executable='parameter_bridge',
+        parameters=[{'config_file': ros_gz_bridge_config}],
+        output='screen'
+    )
 
     return LaunchDescription([
         gz_resource_path,     
@@ -87,6 +94,5 @@ def generate_launch_description():
         gazebo,
         spawn_robot,
         rviz_node,
-        joint_state_publisher_node,
-        
+        ros_gz_bridge,
     ])

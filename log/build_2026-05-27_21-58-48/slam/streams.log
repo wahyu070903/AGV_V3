@@ -1,0 +1,26 @@
+[1.154s] Invoking command in '/home/orsted-793/Documents/AGV_V3/build/slam': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orsted-793/Documents/AGV_V3/build/slam/build --no-deps symlink_data
+[1.587s] running develop
+[1.833s] running egg_info
+[1.833s] creating slam.egg-info
+[1.858s] writing slam.egg-info/PKG-INFO
+[1.859s] writing dependency_links to slam.egg-info/dependency_links.txt
+[1.859s] writing requirements to slam.egg-info/requires.txt
+[1.860s] writing top-level names to slam.egg-info/top_level.txt
+[1.862s] writing manifest file 'slam.egg-info/SOURCES.txt'
+[1.908s] reading manifest file 'slam.egg-info/SOURCES.txt'
+[1.909s] writing manifest file 'slam.egg-info/SOURCES.txt'
+[1.934s] running build_ext
+[1.934s] Creating /home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages/slam.egg-link (link to .)
+[1.935s] 
+[1.935s] Installed /home/orsted-793/Documents/AGV_V3/build/slam
+[1.935s] running symlink_data
+[1.936s] creating /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index
+[1.936s] creating /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index/resource_index
+[1.936s] creating /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index/resource_index/packages
+[1.936s] symbolically linking /home/orsted-793/Documents/AGV_V3/build/slam/resource/slam -> /home/orsted-793/Documents/AGV_V3/install/slam/share/ament_index/resource_index/packages
+[1.936s] symbolically linking /home/orsted-793/Documents/AGV_V3/build/slam/package.xml -> /home/orsted-793/Documents/AGV_V3/install/slam/share/slam
+[1.936s] creating /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/launch
+[1.936s] symbolically linking /home/orsted-793/Documents/AGV_V3/build/slam/launch/slam.launch.py -> /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/launch
+[1.936s] creating /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/config
+[1.936s] symbolically linking /home/orsted-793/Documents/AGV_V3/build/slam/config/slam_params.yaml -> /home/orsted-793/Documents/AGV_V3/install/slam/share/slam/config
+[1.994s] Invoked command in '/home/orsted-793/Documents/AGV_V3/build/slam' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/orsted-793/Documents/AGV_V3/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orsted-793/Documents/AGV_V3/install/slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orsted-793/Documents/AGV_V3/build/slam/build --no-deps symlink_data
