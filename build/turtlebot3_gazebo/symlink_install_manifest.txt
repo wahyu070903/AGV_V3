@@ -4,6 +4,7 @@
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/libobstacle2.so
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/bringup.launch.py
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/empty_world.launch.py
+/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/navigation.launch.py
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/robot_state_publisher.launch.py
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/spawn_turtlebot3.launch.py
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage1.launch.py
@@ -89,6 +90,8 @@
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model-1_4.sdf
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.config
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.sdf
+/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/nav2_params.yaml
+/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/ps4_teleop.yaml
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_burger_bridge.yaml
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_burger_cam_bridge.yaml
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//params/turtlebot3_waffle_bridge.yaml
@@ -107,6 +110,10 @@
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage4.world
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_house.world
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_world.world
+/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//map/map.pgm
+/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//map/map.yaml
+/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//map/my_map.pgm
+/home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/share/turtlebot3_gazebo//map/my_map.yaml
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle1.hpp
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle2.hpp
 /home/orsted-793/Documents/AGV_V3/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacles.hpp

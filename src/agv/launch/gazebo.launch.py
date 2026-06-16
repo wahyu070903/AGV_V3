@@ -28,6 +28,7 @@ def generate_launch_description():
 
     rviz_config_file = os.path.join(pkg_agv, 'config', 'display.rviz')
     ros_gz_bridge_config = os.path.join(pkg_agv, 'config', 'ros_gz_bridge_gazebo.yaml')
+    ps4_config = os.path.join(pkg_agv, 'config', 'ps4_teleop.yaml')
 
     robot_state_publisher = Node(
         package='robot_state_publisher',
@@ -88,11 +89,28 @@ def generate_launch_description():
         output='screen'
     )
 
+    joy_node = Node(
+        package='joy',
+        executable='joy_node',
+        name='joy_node',
+        output='screen'
+    )
+
+    teleop_node = Node(
+        package='teleop_twist_joy',
+        executable='teleop_node',
+        name='teleop_twist_joy',
+        parameters=[ps4_config],
+        output='screen'
+    )
+
     return LaunchDescription([
-        gz_resource_path,     
+        gz_resource_path,
         robot_state_publisher,
         gazebo,
         spawn_robot,
         rviz_node,
         ros_gz_bridge,
+        # joy_node,
+        # teleop_node,
     ])

@@ -222,13 +222,13 @@
     <joint name="lidar_joint" type="fixed">
         <parent link="base_link"/>
         <child link="lidar_link"/>
-        <origin xyz="-0.060 0.0 0.68250 " rpy="0 0 0"/>
+        <origin xyz="-0.060 0.0 0.68250 " rpy="0 0 3.14"/>
         <axis xyz="0 0 1"/>
     </joint>
 
     <link name="lidar_link">
         <visual>
-        <origin xyz="0 0 0.026" rpy="0 0 0"/>
+        <origin xyz="0 0 0.026" rpy="0 0 3.14"/>
         <geometry>
             <cylinder length="0.052" radius="0.032"/>
         </geometry>
@@ -236,7 +236,7 @@
         </visual>
 
         <collision>
-        <origin xyz="0 0 0.26" rpy="0 0 0"/>
+        <origin xyz="0 0 0.026" rpy="0 0 0"/>
         <geometry>
             <cylinder length="0.052" radius="0.032"/>
         </geometry>
@@ -257,7 +257,6 @@
 
     <gazebo reference="lidar_link">
         <sensor name="gpu_lidar" type="gpu_lidar">
-            <pose>0 0 0 0 0 3.14</pose>
             <gz_frame_id>lidar_link</gz_frame_id>
             <topic>scan</topic>
             <update_rate>10</update_rate>
@@ -291,15 +290,15 @@
         <plugin
             filename="gz-sim-ackermann-steering-system"
             name="gz::sim::systems::AckermannSteering">
-            <left_joint>left_front_wheel_joint</left_joint>
-            <right_joint>right_front_wheel_joint</right_joint>
+            <left_joint>left_back_wheel_joint</left_joint>
+            <right_joint>right_back_wheel_joint</right_joint>
             <left_steering_joint>left_steer</left_steering_joint>
             <right_steering_joint>right_steer</right_steering_joint>
-            <kingpin_width>0.35</kingpin_width>
-            <steering_limit>0.349066</steering_limit>
-            <wheel_base>0.99</wheel_base>
-            <wheel_separation>0.35</wheel_separation>
-            <wheel_radius>0.138</wheel_radius>
+            <kingpin_width>0.544</kingpin_width>
+            <steering_limit>0.7854 </steering_limit>
+            <wheel_base>0.98</wheel_base>
+            <wheel_separation>0.544</wheel_separation>
+            <wheel_radius>0.043</wheel_radius>
             <odom_publish_frequency>10</odom_publish_frequency>
             <topic>cmd_vel</topic>
             <odom_topic>odom</odom_topic>

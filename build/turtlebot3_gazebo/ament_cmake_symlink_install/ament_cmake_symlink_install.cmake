@@ -318,8 +318,8 @@ message(STATUS "Execute custom install script")
 # install("TARGETS" "turtlebot3_drive" "obstacles" "obstacle1" "obstacle2" "DESTINATION" "lib/turtlebot3_gazebo")
 include("/home/orsted-793/Documents/AGV_V3/build/turtlebot3_gazebo/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
-# install(DIRECTORY "launch" "models" "params" "rviz" "urdf" "worlds" "DESTINATION" "share/turtlebot3_gazebo/")
-ament_cmake_symlink_install_directory("/home/orsted-793/Documents/AGV_V3/src/turtlebot3_gazebo" DIRECTORY "launch" "models" "params" "rviz" "urdf" "worlds" "DESTINATION" "share/turtlebot3_gazebo/")
+# install(DIRECTORY "launch" "models" "params" "rviz" "urdf" "worlds" "map" "DESTINATION" "share/turtlebot3_gazebo/")
+ament_cmake_symlink_install_directory("/home/orsted-793/Documents/AGV_V3/src/turtlebot3_gazebo" DIRECTORY "launch" "models" "params" "rviz" "urdf" "worlds" "map" "DESTINATION" "share/turtlebot3_gazebo/")
 
 # install(DIRECTORY "include/" "DESTINATION" "include/")
 ament_cmake_symlink_install_directory("/home/orsted-793/Documents/AGV_V3/src/turtlebot3_gazebo" DIRECTORY "include/" "DESTINATION" "include/")
